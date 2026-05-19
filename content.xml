@@ -1,0 +1,1321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260519221513HXOXCA</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605192215135PGIJK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>PALABRAS QUE CUENTAN HISTORIAS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>ESCRIBIMOS NUESTRO CUENTO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Irene Mota Rivas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Creación de un cuento digital con alumnado de 1º Educación Primaria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779221704219</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7o-p06588xj1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7o-p06588xj1</odePageId>
+      <odeBlockId>block-1778838182599-a11k5fu78</odeBlockId>
+      <blockName>Palabras que cuentan historias</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7o-p06588xj1</odePageId>
+          <odeBlockId>block-1778838182599-a11k5fu78</odeBlockId>
+          <odeIdeviceId>idevice-1778838182593-htt8adboj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><img src="{{context_path}}/content/resources/Texto (4).png" width="1536" height="1086" alt="" /></p>
+<p style="text-align: justify;">El proyecto va dirigido al alumnado de 1º de Educación Primaria. Se realizará desde el área de Lengua, pudiendo incluir saberes de otras áreas como Educación Artística o Conocimiento del Medio. Su temporalización será de unas tres semanas aproximadamente (12 - 15 sesiones). Y se realizará en español, siendo el idioma conocido por todo el alumnado.</p>
+<p style="text-align: justify;">El alumnado trabajará la lectoescritura mediante la creación de un cuento propio, partiendo de sus vivencias e intereses.</p>
+<p style="text-align: justify;">A lo largo del proyecto se trabajarán:</p>
+<ul>
+<li>Reconocimiento de letras, sílabas y palabras.<br /></li>
+<li>Construcción de frases sencillas.<br /></li>
+<li>Comprensión de la estructura básica del cuento (inicio, nudo y desenlace).<br /></li>
+<li>Expresión oral mediante la narración.<br /></li>
+<li>Creatividad e imaginación.<br /></li>
+</ul>
+<p>Además, el alumnado utilizará herramientas digitales de forma activa para:</p>
+<ul>
+<li>Crear su propio cuento digital, incorporando texto e imágenes.<br /></li>
+<li>Grabar su voz narrando el cuento.<br /></li>
+<li>Insertar dibujos propios realizados en papel.<br /></li>
+<li>Visualizar y comentar los cuentos de sus compañeros.<br /></li>
+</ul>
+<p style="text-align: justify;">Como producto final, el alumnado elaborará un cuento ilustrado, que pasaremos a formato digital, que será compartido y presentado al resto del grupo.</p>
+<p style="text-align: justify;">La integración de las tecnologías digitales permite que el alumnado adopte un papel activo en su aprendizaje, pasando de ser consumidor a creador de contenidos. El uso de herramientas como Book Creator favorece la motivación, la creatividad y el desarrollo de la competencia digital desde edades tempranas, siempre de manera guiada y adaptada a su nivel. También su uso facilita la inclusión de todo el alumnado, especialmente de aquellos que puedan presentar dificultades en la escritura, permitiéndoles expresarse a través de otros medios como los dibujos e imágenes.</p>
+<p style="text-align: justify;">Este proyecto se diseña a partir de las conclusiones obtenidas en la rutina de pensamiento previa, en la que se identificó:</p>
+<ul>
+<li>La necesidad de partir de los intereses del alumnado para favorecer su motivación.<br /></li>
+<li>La importancia de trabajar la lectoescritura de forma significativa y contextualizada. <br /></li>
+<li>La conveniencia de utilizar metodologías activas que promuevan la participación. <br /></li>
+<li>La utilidad de integrar herramientas digitales de forma sencilla y funcional.</li>
+</ul>
+<p><br />El cuento se selecciona como eje vertebrador por su alto valor pedagógico en esta etapa, ya que permite desarrollar la competencia lingüística de manera global (escuchar, hablar, leer y escribir). Además la propuesta favorece la atención a la diversidad, permitiendo adaptarse a diferentes ritmos de aprendizaje. Y, la temporalización flexible y la integración de varias áreas, contribuyen a un aprendizaje interdisciplinar y significativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778838182593-htt8adboj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/Texto (4).png\" width=\"1536\" height=\"1086\" alt=\"\" /></p>\n<p style=\"text-align: justify;\">El proyecto va dirigido al alumnado de 1º de Educación Primaria. Se realizará desde el área de Lengua, pudiendo incluir saberes de otras áreas como Educación Artística o Conocimiento del Medio. Su temporalización será de unas tres semanas aproximadamente (12 - 15 sesiones). Y se realizará en español, siendo el idioma conocido por todo el alumnado.</p>\n<p style=\"text-align: justify;\">El alumnado trabajará la lectoescritura mediante la creación de un cuento propio, partiendo de sus vivencias e intereses.</p>\n<p style=\"text-align: justify;\">A lo largo del proyecto se trabajarán:</p>\n<ul>\n<li>Reconocimiento de letras, sílabas y palabras.<br /></li>\n<li>Construcción de frases sencillas.<br /></li>\n<li>Comprensión de la estructura básica del cuento (inicio, nudo y desenlace).<br /></li>\n<li>Expresión oral mediante la narración.<br /></li>\n<li>Creatividad e imaginación.<br /></li>\n</ul>\n<p>Además, el alumnado utilizará herramientas digitales de forma activa para:</p>\n<ul>\n<li>Crear su propio cuento digital, incorporando texto e imágenes.<br /></li>\n<li>Grabar su voz narrando el cuento.<br /></li>\n<li>Insertar dibujos propios realizados en papel.<br /></li>\n<li>Visualizar y comentar los cuentos de sus compañeros.<br /></li>\n</ul>\n<p style=\"text-align: justify;\">Como producto final, el alumnado elaborará un cuento ilustrado, que pasaremos a formato digital, que será compartido y presentado al resto del grupo.</p>\n<p style=\"text-align: justify;\">La integración de las tecnologías digitales permite que el alumnado adopte un papel activo en su aprendizaje, pasando de ser consumidor a creador de contenidos. El uso de herramientas como Book Creator favorece la motivación, la creatividad y el desarrollo de la competencia digital desde edades tempranas, siempre de manera guiada y adaptada a su nivel. También su uso facilita la inclusión de todo el alumnado, especialmente de aquellos que puedan presentar dificultades en la escritura, permitiéndoles expresarse a través de otros medios como los dibujos e imágenes.</p>\n<p style=\"text-align: justify;\">Este proyecto se diseña a partir de las conclusiones obtenidas en la rutina de pensamiento previa, en la que se identificó:</p>\n<ul>\n<li>La necesidad de partir de los intereses del alumnado para favorecer su motivación.<br /></li>\n<li>La importancia de trabajar la lectoescritura de forma significativa y contextualizada. <br /></li>\n<li>La conveniencia de utilizar metodologías activas que promuevan la participación. <br /></li>\n<li>La utilidad de integrar herramientas digitales de forma sencilla y funcional.</li>\n</ul>\n<p><br />El cuento se selecciona como eje vertebrador por su alto valor pedagógico en esta etapa, ya que permite desarrollar la competencia lingüística de manera global (escuchar, hablar, leer y escribir). Además la propuesta favorece la atención a la diversidad, permitiendo adaptarse a diferentes ritmos de aprendizaje. Y, la temporalización flexible y la integración de varias áreas, contribuyen a un aprendizaje interdisciplinar y significativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7r-ybbyihbnf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad en internet</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad en internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad en internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7r-ybbyihbnf</odePageId>
+      <odeBlockId>block-1778838425571-mwyl9fcrl</odeBlockId>
+      <blockName>Infografía</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7r-ybbyihbnf</odePageId>
+          <odeBlockId>block-1778838425571-mwyl9fcrl</odeBlockId>
+          <odeIdeviceId>idevice-1778838425568-dbko5vwt2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Seguridad en.png" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778838425568-dbko5vwt2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Seguridad en.png\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7s-bsbn9ca0v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final: nuestro libro digital</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final: nuestro libro digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final: nuestro libro digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7s-bsbn9ca0v</odePageId>
+      <odeBlockId>block-1778838602774-vpwgnbwpd</odeBlockId>
+      <blockName>Book Creator</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7s-bsbn9ca0v</odePageId>
+          <odeBlockId>block-1778838602774-vpwgnbwpd</odeBlockId>
+          <odeIdeviceId>idevice-1778838602769-cu81l7cn1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La herramienta digital que propongo para la realización del producto final de mi situación de aprendizaje es <strong>Book Creator.</strong></p>
+<p style="text-align: justify;">El objetivo de su uso es que el alumnado pueda crear su propio cuento en formato digital, integrando texto, imágenes y audio. De este modo, no solo trabajan la expresión escrita, sino también la expresión oral (grabando su voz) y la creatividad.</p>
+<p style="text-align: justify;">He elegido esta herramienta por varios motivos:</p>
+<ul>
+<li style="text-align: justify;"><strong>Facilidad de uso: </strong>Es muy intuitiva, lo que la hace adecuada para alumnado de 1º de Primaria, que se encuentra en un nivel inicial de competencia digital.<br /></li>
+<li style="text-align: justify;"><strong>Versatilidad:</strong> Permite añadir texto, dibujos, imágenes y grabaciones de audio, adaptándose a distintos ritmos de aprendizaje.<br /></li>
+<li style="text-align: justify;"><strong>Accesibilidad:</strong> Puede utilizarse en tabletas o dispositivos sencillos, habituales en muchos centros educativos.<br /></li>
+<li style="text-align: justify;"><strong>Inclusión:</strong> El alumnado con dificultades en la escritura puede participar grabando su voz o utilizando apoyos visuales.<br /></li>
+<li style="text-align: justify;"><strong>Motivación: </strong>El hecho de crear un libro digital propio resulta altamente motivador para el alumnado.</li>
+</ul>
+<p style="text-align: justify;"><br />Además, esta herramienta favorece un uso activo de las TIC, ya que el alumnado no solo consume contenidos, sino que crea su propio producto digital.</p>
+<p style="text-align: justify;">En el contexto de mi aula, su uso es viable, ya que disponemos de una pizarra digital interactiva y contamos con ordenadores portátiles que se pueden utilizar para trabajar en pequeños grupos, facilitando el aprendizaje cooperativo, cuando tengamos con un docente de refuerzo en el aula. </p>
+<p style="text-align: justify;">Igualmente, también podríamos utilizar <strong>Canva </strong>para la realización de nuestro proyecto como alternativa a Book Creator.</p>
+<p style="text-align: justify;">Considero que estas herramientas se adaptan adecuadamente a la edad, características y necesidades del alumnado, permitiendo un uso significativo y educativo de la tecnología.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778838602769-cu81l7cn1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La herramienta digital que propongo para la realización del producto final de mi situación de aprendizaje es <strong>Book Creator.</strong></p>\n<p style=\"text-align: justify;\">El objetivo de su uso es que el alumnado pueda crear su propio cuento en formato digital, integrando texto, imágenes y audio. De este modo, no solo trabajan la expresión escrita, sino también la expresión oral (grabando su voz) y la creatividad.</p>\n<p style=\"text-align: justify;\">He elegido esta herramienta por varios motivos:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Facilidad de uso: </strong>Es muy intuitiva, lo que la hace adecuada para alumnado de 1º de Primaria, que se encuentra en un nivel inicial de competencia digital.<br /></li>\n<li style=\"text-align: justify;\"><strong>Versatilidad:</strong> Permite añadir texto, dibujos, imágenes y grabaciones de audio, adaptándose a distintos ritmos de aprendizaje.<br /></li>\n<li style=\"text-align: justify;\"><strong>Accesibilidad:</strong> Puede utilizarse en tabletas o dispositivos sencillos, habituales en muchos centros educativos.<br /></li>\n<li style=\"text-align: justify;\"><strong>Inclusión:</strong> El alumnado con dificultades en la escritura puede participar grabando su voz o utilizando apoyos visuales.<br /></li>\n<li style=\"text-align: justify;\"><strong>Motivación: </strong>El hecho de crear un libro digital propio resulta altamente motivador para el alumnado.</li>\n</ul>\n<p style=\"text-align: justify;\"><br />Además, esta herramienta favorece un uso activo de las TIC, ya que el alumnado no solo consume contenidos, sino que crea su propio producto digital.</p>\n<p style=\"text-align: justify;\">En el contexto de mi aula, su uso es viable, ya que disponemos de una pizarra digital interactiva y contamos con ordenadores portátiles que se pueden utilizar para trabajar en pequeños grupos, facilitando el aprendizaje cooperativo, cuando tengamos con un docente de refuerzo en el aula. </p>\n<p style=\"text-align: justify;\">Igualmente, también podríamos utilizar <strong>Canva </strong>para la realización de nuestro proyecto como alternativa a Book Creator.</p>\n<p style=\"text-align: justify;\">Considero que estas herramientas se adaptan adecuadamente a la edad, características y necesidades del alumnado, permitiendo un uso significativo y educativo de la tecnología.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7t-jj377k1s7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenido</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenido</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenido</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7t-jj377k1s7</odePageId>
+      <odeBlockId>block-1778838914864-isd6bc4ai</odeBlockId>
+      <blockName>Padlet alumnado</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7t-jj377k1s7</odePageId>
+          <odeBlockId>block-1778838914864-isd6bc4ai</odeBlockId>
+          <odeIdeviceId>idevice-1778838914860-8cr0ifxfv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para el desarrollo del proyecto se ha diseñado un <a href="https://padlet.com/imotriv702/palabras-que-cuentan-historias-79u1uqizpg3s8myr" title="">Padlet</a> para el alumnado donde se describen los pasos a seguir, así como otros materiales y recursos que pueden ser de utilidad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778838914860-8cr0ifxfv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para el desarrollo del proyecto se ha diseñado un <a href=\"https://padlet.com/imotriv702/palabras-que-cuentan-historias-79u1uqizpg3s8myr\" title=\"\">Padlet</a> para el alumnado donde se describen los pasos a seguir, así como otros materiales y recursos que pueden ser de utilidad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7t-jj377k1s7</odePageId>
+      <odeBlockId>block-1778839837339-it91gqhzs</odeBlockId>
+      <blockName>Symbaloo docentes</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7t-jj377k1s7</odePageId>
+          <odeBlockId>block-1778839837339-it91gqhzs</odeBlockId>
+          <odeIdeviceId>idevice-1778839837334-4ckmh6ah1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En <a href="https://www.symbaloo.com/shared/AAAAA_0G7TcAA41_W3PiQw==" title="">Symbaloo</a> se han recogido las principales herramientas digitales que utilizo diariamente y que pondré en uso para el desarrollo del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778839837334-4ckmh6ah1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En <a href=\"https://www.symbaloo.com/shared/AAAAA_0G7TcAA41_W3PiQw==\" title=\"\">Symbaloo</a> se han recogido las principales herramientas digitales que utilizo diariamente y que pondré en uso para el desarrollo del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7u-6q7cgv9i1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea del tiempo</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea del tiempo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea del tiempo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7u-6q7cgv9i1</odePageId>
+      <odeBlockId>block-1778840005947-r8ja0yb3i</odeBlockId>
+      <blockName>Desarrollo por sesiones</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7u-6q7cgv9i1</odePageId>
+          <odeBlockId>block-1778840005947-r8ja0yb3i</odeBlockId>
+          <odeIdeviceId>idevice-1778840005944-1v2ngmyux</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Texto (1).png" width="1536" height="1086" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778840005944-1v2ngmyux","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Texto (1).png\" width=\"1536\" height=\"1086\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7u-ndbbz0rng</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7u-ndbbz0rng</odePageId>
+      <odeBlockId>block-1778840187859-3wuvgut7i</odeBlockId>
+      <blockName>Criterios de evaluación para cada tarea</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7u-ndbbz0rng</odePageId>
+          <odeBlockId>block-1778840187859-3wuvgut7i</odeBlockId>
+          <odeIdeviceId>idevice-1778840187854-shhfypkyu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Tarea 1: Descubrimos los cuentos.</strong></p>
+<p>2.1.a. Comprender el sentido de textos orales y multimodales sencillos, reconociendo las ideas principales y los mensajes explícitos. </p>
+<p><strong>Tarea 2: Partes del cuento.</strong></p>
+<p>4.1.a. Leer textos escritos y multimodales adecuados a su desarrollo cognitivo, identificando el sentido global y la información relevante y movilizando de forma acompañada estrategias básicas de comprensión, para adquirir conocimiento.<br /></p>
+<p><strong>Tarea 3: Creamos un personaje.</strong></p>
+<p> 3.1.a. Producir textos orales y multimodales sencillos, con planificación acompañada a partir de modelos dados.<br /></p>
+<p><strong>Tarea 4: Elegimos un lugar y Tarea 5: Inventamos un problema.</strong></p>
+<p>3.2.a. Participar en interacciones orales, a partir de modelos dados utilizando algunas normas básicas de la cortesía lingüística.</p>
+<p><strong>Tarea 6: Desarrollamos una historia.</strong></p>
+<p>5.1.a. Producir textos escritos y multimodales sencillos y coherentes, desde las diferentes etapas del proceso evolutivo de la escritura, ajustándose a modelos dados. </p>
+<p><strong>Tarea 7: Escribimos el inicio y el final.</strong></p>
+<p>8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. </p>
+<p>9.1.a. Iniciarse en la reflexión sobre el funcionamiento de la lengua, prestando especial atención a la concordancia y a las relaciones de significado entre las palabras, a partir de la observación, comparación y manipulación de palabras, en un proceso acompañado de comprensión de textos en contextos significativos.</p>
+<p><strong>Tarea 8: Creamos el cuento digital.</strong></p>
+<p>9.2.a. Revisar los textos propios y subsanar algunos problemas de comprensión lectora, de manera acompañada, usando la terminología lingüística básica adecuada. </p>
+<p>6.2.a. Compartir los resultados de un proceso de investigación sencillo, individual o grupal, sobre algún tema de interés personal orientado y realizado de manera acompañada.</p>
+<p>6.3.a. Iniciarse de manera acompañada en el uso, seguro y saludable de las tecnologías digitales en relación con la búsqueda de la información.</p>
+<p><strong>Tarea 9: Presentamos nuestro cuento.</strong></p>
+<p style="text-align: justify;">7.2.a. Compartir oralmente la experiencia de lectura iniciándose en la participación en comunidades lectoras de ámbito escolar para conseguir disfrutar de la dimensión social de la lectura. </p>
+<p style="text-align: justify;"><br />8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. <br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778840187854-shhfypkyu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Tarea 1: Descubrimos los cuentos.</strong></p>\n<p>2.1.a. Comprender el sentido de textos orales y multimodales sencillos, reconociendo las ideas principales y los mensajes explícitos. </p>\n<p><strong>Tarea 2: Partes del cuento.</strong></p>\n<p>4.1.a. Leer textos escritos y multimodales adecuados a su desarrollo cognitivo, identificando el sentido global y la información relevante y movilizando de forma acompañada estrategias básicas de comprensión, para adquirir conocimiento.<br /></p>\n<p><strong>Tarea 3: Creamos un personaje.</strong></p>\n<p> 3.1.a. Producir textos orales y multimodales sencillos, con planificación acompañada a partir de modelos dados.<br /></p>\n<p><strong>Tarea 4: Elegimos un lugar y Tarea 5: Inventamos un problema.</strong></p>\n<p>3.2.a. Participar en interacciones orales, a partir de modelos dados utilizando algunas normas básicas de la cortesía lingüística.</p>\n<p><strong>Tarea 6: Desarrollamos una historia.</strong></p>\n<p>5.1.a. Producir textos escritos y multimodales sencillos y coherentes, desde las diferentes etapas del proceso evolutivo de la escritura, ajustándose a modelos dados. </p>\n<p><strong>Tarea 7: Escribimos el inicio y el final.</strong></p>\n<p>8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. </p>\n<p>9.1.a. Iniciarse en la reflexión sobre el funcionamiento de la lengua, prestando especial atención a la concordancia y a las relaciones de significado entre las palabras, a partir de la observación, comparación y manipulación de palabras, en un proceso acompañado de comprensión de textos en contextos significativos.</p>\n<p><strong>Tarea 8: Creamos el cuento digital.</strong></p>\n<p>9.2.a. Revisar los textos propios y subsanar algunos problemas de comprensión lectora, de manera acompañada, usando la terminología lingüística básica adecuada. </p>\n<p>6.2.a. Compartir los resultados de un proceso de investigación sencillo, individual o grupal, sobre algún tema de interés personal orientado y realizado de manera acompañada.</p>\n<p>6.3.a. Iniciarse de manera acompañada en el uso, seguro y saludable de las tecnologías digitales en relación con la búsqueda de la información.</p>\n<p><strong>Tarea 9: Presentamos nuestro cuento.</strong></p>\n<p style=\"text-align: justify;\">7.2.a. Compartir oralmente la experiencia de lectura iniciándose en la participación en comunidades lectoras de ámbito escolar para conseguir disfrutar de la dimensión social de la lectura. </p>\n<p style=\"text-align: justify;\"><br />8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. <br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7v-ithrhz3ox</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7v-ithrhz3ox</odePageId>
+      <odeBlockId>block-1778840590210-e36z08xdw</odeBlockId>
+      <blockName>Rúbrica de evaluación</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7v-ithrhz3ox</odePageId>
+          <odeBlockId>block-1778840590210-e36z08xdw</odeBlockId>
+          <odeIdeviceId>idevice-1778840590207-a5ti1gmfz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué se evaluará?</strong></p>
+<p>La rúbrica se utilizará para evaluar:</p>
+<ul>
+<li>La creación del personaje<br /></li>
+<li>La estructura básica del cuento<br /></li>
+<li>La expresión oral y escrita<br /></li>
+<li>La creatividad<br /></li>
+<li>El uso adecuado de herramientas digitales<br /></li>
+<li>La participación y trabajo cooperativo</li>
+</ul>
+<p><strong> ¿Cuándo se utilizará?</strong></p>
+<p>Se aplicará:</p>
+<ul>
+<li>Durante el desarrollo de las tareas<br /></li>
+<li>En la elaboración del producto final<br /></li>
+<li>En la presentación oral del cuento digital</li>
+</ul>
+<p><strong>¿Cómo se obtendrán y analizarán los datos?</strong></p>
+<p>La observación sistemática y la rúbrica permitirán recoger información sobre:</p>
+<ul>
+<li>Dificultades en la escritura<br /></li>
+<li>Comprensión de la estructura narrativa<br /></li>
+<li>Nivel de participación<br /></li>
+<li>Uso de herramientas digitales</li>
+</ul>
+<p><br /><strong>Estos datos servirán para:</strong></p>
+<ul>
+<li>Adaptar futuras actividades<br /></li>
+<li>Reforzar aprendizajes necesarios<br /></li>
+<li>Proporcionar feedback individualizado<br /></li>
+<li>Mejorar la práctica docente<br /></li>
+</ul>
+<p><img src="{{context_path}}/content/resources/Rúbrica.png" width="1076" height="660" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778840590207-a5ti1gmfz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué se evaluará?</strong></p>\n<p>La rúbrica se utilizará para evaluar:</p>\n<ul>\n<li>La creación del personaje<br /></li>\n<li>La estructura básica del cuento<br /></li>\n<li>La expresión oral y escrita<br /></li>\n<li>La creatividad<br /></li>\n<li>El uso adecuado de herramientas digitales<br /></li>\n<li>La participación y trabajo cooperativo</li>\n</ul>\n<p><strong> ¿Cuándo se utilizará?</strong></p>\n<p>Se aplicará:</p>\n<ul>\n<li>Durante el desarrollo de las tareas<br /></li>\n<li>En la elaboración del producto final<br /></li>\n<li>En la presentación oral del cuento digital</li>\n</ul>\n<p><strong>¿Cómo se obtendrán y analizarán los datos?</strong></p>\n<p>La observación sistemática y la rúbrica permitirán recoger información sobre:</p>\n<ul>\n<li>Dificultades en la escritura<br /></li>\n<li>Comprensión de la estructura narrativa<br /></li>\n<li>Nivel de participación<br /></li>\n<li>Uso de herramientas digitales</li>\n</ul>\n<p><br /><strong>Estos datos servirán para:</strong></p>\n<ul>\n<li>Adaptar futuras actividades<br /></li>\n<li>Reforzar aprendizajes necesarios<br /></li>\n<li>Proporcionar feedback individualizado<br /></li>\n<li>Mejorar la práctica docente<br /></li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/Rúbrica.png\" width=\"1076\" height=\"660\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7v-ithrhz3ox</odePageId>
+      <odeBlockId>block-1778840749692-2r652u8be</odeBlockId>
+      <blockName>Diana de autoevaluación</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7v-ithrhz3ox</odePageId>
+          <odeBlockId>block-1778840749692-2r652u8be</odeBlockId>
+          <odeIdeviceId>idevice-1778840749689-vvydijw4x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué se evaluará?</strong></p>
+<p>La diana permitirá que el alumnado reflexione sobre:</p>
+<ul>
+<li>Su participación<br /></li>
+<li>Su esfuerzo<br /></li>
+<li>Su creatividad<br /></li>
+<li>El trabajo en equipo<br /></li>
+<li>El uso de herramientas digitales</li>
+</ul>
+<p><strong>¿Cuándo se utilizará?</strong></p>
+<p>Se realizará:</p>
+<ul>
+<li>Al finalizar el proyecto<br /></li>
+<li>Después de presentar el cuento digital</li>
+</ul>
+<p><strong>¿Cómo se obtendrán y analizarán los datos?</strong></p>
+<p>La información obtenida permitirá:</p>
+<ul>
+<li>Conocer cómo percibe el alumnado su aprendizaje<br /></li>
+<li>Detectar actividades motivadoras o difíciles<br /></li>
+<li>Favorecer la reflexión personal<br /></li>
+<li>Mejorar futuras propuestas didácticas</li>
+</ul>
+<p><br />Al tratarse de alumnado de 1º de Primaria, la diana utilizará elementos visuales y lenguaje sencillo.</p>
+<p><img src="{{context_path}}/content/resources/Mi diana de autoevaluación.png" width="762" height="732" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778840749689-vvydijw4x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué se evaluará?</strong></p>\n<p>La diana permitirá que el alumnado reflexione sobre:</p>\n<ul>\n<li>Su participación<br /></li>\n<li>Su esfuerzo<br /></li>\n<li>Su creatividad<br /></li>\n<li>El trabajo en equipo<br /></li>\n<li>El uso de herramientas digitales</li>\n</ul>\n<p><strong>¿Cuándo se utilizará?</strong></p>\n<p>Se realizará:</p>\n<ul>\n<li>Al finalizar el proyecto<br /></li>\n<li>Después de presentar el cuento digital</li>\n</ul>\n<p><strong>¿Cómo se obtendrán y analizarán los datos?</strong></p>\n<p>La información obtenida permitirá:</p>\n<ul>\n<li>Conocer cómo percibe el alumnado su aprendizaje<br /></li>\n<li>Detectar actividades motivadoras o difíciles<br /></li>\n<li>Favorecer la reflexión personal<br /></li>\n<li>Mejorar futuras propuestas didácticas</li>\n</ul>\n<p><br />Al tratarse de alumnado de 1º de Primaria, la diana utilizará elementos visuales y lenguaje sencillo.</p>\n<p><img src=\"{{context_path}}/content/resources/Mi diana de autoevaluación.png\" width=\"762\" height=\"732\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7v-up162d2a1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7v-up162d2a1</odePageId>
+      <odeBlockId>block-1778841723432-ozg03y3z7</odeBlockId>
+      <blockName>Tareas, CE, agrupamientos, temporalización y herramientas.</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7v-up162d2a1</odePageId>
+          <odeBlockId>block-1778841723432-ozg03y3z7</odeBlockId>
+          <odeIdeviceId>idevice-1778841723425-z4djepmsj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" height="291" style="width: 94.8439%; height: 3605.2px;">
+<tbody>
+<tr style="height: 58.4px;">
+<td style="width: 24.2192%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong>TAREAS</strong></span></td>
+<td style="width: 23.4544%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong>CRITERIOS DE EVALUACIÓN</strong></span></td>
+<td style="width: 31.8638%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong>COMPETENCIAS ESPECÍFICAS</strong></span></td>
+<td style="width: 20.5263%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong>SABERES BÁSICOS</strong></span></td>
+</tr>
+<tr style="height: 256.8px;">
+<td style="width: 24.2192%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p style="text-align: justify;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong>Tarea 1: Descubrimos los cuentos.</strong> </span></p>
+<p style="text-align: justify;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;">Escucha y visualización de cuentos digitales.</span></p>
+<p><br /></p>
+</td>
+<td style="width: 23.4544%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;">2.1.a. Comprender el sentido de textos orales y multimodales sencillos, reconociendo las ideas principales y los mensajes explícitos. </span><br /></td>
+<td style="width: 31.8638%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">2. Comprender e interpretar textos orales y multimodales, identificando el sentido general y la información más relevante, y valorando con ayuda aspectos formales y de contenidos básicos, para construir conocimiento y responder a diferentes necesidades comunicativas.</span></td>
+<td style="width: 20.5263%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.2.3.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.2.</span></td>
+</tr>
+<tr style="height: 455.2px;">
+<td style="width: 24.2192%; text-align: justify; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid;">
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 2: Partes del cuento.</strong></span></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">El alumnado identifica las partes del cuento (inicio, nudo y desenlace) mediante actividades visuales e interactivas.</span></p>
+<p><br /></p>
+<p style="text-align: center;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong><br /></strong></span></p>
+</td>
+<td style="width: 23.4544%; text-align: justify; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid;"><span style="font-family: georgia, palatino, serif; font-size: 10pt;"> 4.1.a. Leer textos escritos y multimodales adecuados a su desarrollo cognitivo, identificando el sentido global y la información relevante y movilizando de forma acompañada estrategias básicas de comprensión, para adquirir conocimiento.<br /></span></td>
+<td style="width: 31.8638%; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">4. Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita e implícita, realizando con ayuda reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos.</span></td>
+<td style="width: 20.5263%; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.4.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.3.</span></td>
+</tr>
+<tr style="height: 296.8px;">
+<td style="width: 24.2192%; height: 296.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;">
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 3: Creamos un personaje.</strong></span></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">El alumnado inventa un personaje, lo dibuja y lo describe de forma oral.</span></p>
+<p><br /></p>
+</td>
+<td style="width: 23.4544%; height: 296.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">3.1.a. Producir textos orales y multimodales sencillos, con planificación acompañada a partir de modelos dados.</span><br /></td>
+<td style="width: 31.8638%; height: 296.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">3. Producir textos orales y multimodales, con coherencia, claridad y registro adecuados, para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas.</span></td>
+<td style="width: 20.5263%; height: 296.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.2.2.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.3</span></td>
+</tr>
+<tr style="height: 440.8px;">
+<td style="width: 24.2192%; height: 440.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;">
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 4: Elegimos un lugar.</strong></span></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">El alumnado crea y describe un lugar en el que se desarrolla su historia.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 5: Inventamos un problema.</strong></span></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">El alumnado piensa que le ocurrirá su personaje dentro de la historia.</span><br /></p>
+</td>
+<td style="width: 23.4544%; height: 440.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">3.2.a. Participar en interacciones orales, a partir de modelos dados utilizando algunas normas básicas de la cortesía lingüística.</span></td>
+<td style="width: 31.8638%; height: 440.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">3. Producir textos orales y multimodales, con coherencia, claridad y registro adecuados, para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas.</span></td>
+<td style="width: 20.5263%; height: 440.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.1.</span></td>
+</tr>
+<tr style="height: 312.8px;">
+<td style="width: 24.2192%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 6: Desarrollamos la historia.</strong></span></p>
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">El alumnado secuencia qué ocurre después en su cuento, organizando ideas de forma lógica. </span></p>
+</td>
+<td style="width: 23.4544%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">5.1.a. Producir textos escritos y multimodales sencillos y coherentes, desde las diferentes etapas del proceso evolutivo de la escritura, ajustándose a modelos dados. </span></p>
+</td>
+<td style="width: 31.8638%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">5. Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, textualización, revisión y edición, para construir conocimiento y para dar respuesta a demandas comunicativas concretas.</span></td>
+<td style="width: 20.5263%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.2.2.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.2.3.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.5.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.6.</span></td>
+</tr>
+<tr style="height: 702.8px;">
+<td style="width: 24.2192%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 7: Escribimos el inicio y el final.</strong></span></p>
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">El alumnado redacta frases sencillas para el inicio y el final del cuento con ayuda del docente</span></p>
+<p><br /></p>
+</td>
+<td style="width: 23.4544%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. </span></p>
+<p style="text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">9.1.a. Iniciarse en la reflexión sobre el funcionamiento de la lengua, prestando especial atención a la concordancia y a las relaciones de significado entre las palabras, a partir de la observación, comparación y manipulación de palabras, en un proceso acompañado de comprensión de textos en contextos significativos.</span></p>
+</td>
+<td style="width: 31.8638%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">8. Leer, interpretar y analizar, de manera acompañada, obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria.</span></td>
+<td style="width: 20.5263%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid;">
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.C.3.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.C.7.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.5.</span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.1.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.2.</span></p>
+</td>
+</tr>
+<tr style="height: 584.8px;">
+<td style="width: 24.2192%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;"><strong>Tarea 8: Creamos el cuento digital.</strong></span></p>
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;">El alumnado elabora su cuento digital incluyendo texto, imágenes y narración oral. </span></p>
+<p><br /></p>
+</td>
+<td style="width: 23.4544%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;"> </span><br /><span style="font-family: georgia, palatino, serif; font-size: 10pt;">9.2.a. Revisar los textos propios y subsanar algunos problemas de comprensión lectora, de manera acompañada, usando la terminología lingüística básica adecuada. </span></p>
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;">6.2.a. Compartir los resultados de un proceso de investigación sencillo, individual o grupal, sobre algún tema de interés personal orientado y realizado de manera acompañada.</span></p>
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;">6.3.a. Iniciarse de manera acompañada en el uso, seguro y saludable de las tecnologías digitales en relación con la búsqueda de la información.</span></p>
+</td>
+<td style="width: 31.8638%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;">
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;">9. Reflexionar de forma guiada sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada, para iniciarse en el desarrollo de la conciencia lingüística y para mejorar las destrezas de producción y comprensión oral y escrita.</span></p>
+<p><span style="font-family: georgia, palatino, serif; font-size: 10pt;">6. Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada y con el debido acompañamiento, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y para comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual.</span></p>
+</td>
+<td style="width: 20.5263%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid;">
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.2.2.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.3.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.5.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.6.</span><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.6.</span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.6.</span></p>
+</td>
+</tr>
+<tr style="height: 496.8px;">
+<td style="width: 24.2192%; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify; height: 496.8px;">
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong>Tarea 9: Presentamos nuestro cuento.</strong></span></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">Cada pareja presenta su cuento al grupo clase</span></p>
+<p><br /></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;"><strong><br /></strong></span></p>
+</td>
+<td style="width: 23.4544%; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify; height: 496.8px;">
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;"> 7.2.a. Compartir oralmente la experiencia de lectura iniciándose en la participación en comunidades lectoras de ámbito escolar para conseguir disfrutar de la dimensión social de la lectura. </span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. </span><br /></p>
+</td>
+<td style="width: 31.8638%; background-color: #ffffff; border-color: #169179; border-style: solid; height: 496.8px;">
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">7. Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora, para fomentar el gusto por la lectura como fuente de placer y para disfrutar de su dimensión social.</span></p>
+<p><span style="font-size: 10pt; font-family: georgia, palatino, serif;">8. Leer, interpretar y analizar, de manera acompañada, obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria.</span></p>
+</td>
+<td style="width: 20.5263%; background-color: #ffffff; border-color: #169179; border-style: solid; height: 496.8px;">
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.B.3.4.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.C.5.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.C.8.</span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;"></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.C.3.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.C.7.</span><br /><span style="font-size: 10pt; font-family: georgia, palatino, serif;">LCL.1.D.5.</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778841723425-z4djepmsj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" height=\"291\" style=\"width: 94.8439%; height: 3605.2px;\">\n<tbody>\n<tr style=\"height: 58.4px;\">\n<td style=\"width: 24.2192%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong>TAREAS</strong></span></td>\n<td style=\"width: 23.4544%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong>CRITERIOS DE EVALUACIÓN</strong></span></td>\n<td style=\"width: 31.8638%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong>COMPETENCIAS ESPECÍFICAS</strong></span></td>\n<td style=\"width: 20.5263%; height: 58.4px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong>SABERES BÁSICOS</strong></span></td>\n</tr>\n<tr style=\"height: 256.8px;\">\n<td style=\"width: 24.2192%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p style=\"text-align: justify;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong>Tarea 1: Descubrimos los cuentos.</strong> </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">Escucha y visualización de cuentos digitales.</span></p>\n<p><br /></p>\n</td>\n<td style=\"width: 23.4544%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">2.1.a. Comprender el sentido de textos orales y multimodales sencillos, reconociendo las ideas principales y los mensajes explícitos. </span><br /></td>\n<td style=\"width: 31.8638%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">2. Comprender e interpretar textos orales y multimodales, identificando el sentido general y la información más relevante, y valorando con ayuda aspectos formales y de contenidos básicos, para construir conocimiento y responder a diferentes necesidades comunicativas.</span></td>\n<td style=\"width: 20.5263%; height: 256.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.2.3.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.2.</span></td>\n</tr>\n<tr style=\"height: 455.2px;\">\n<td style=\"width: 24.2192%; text-align: justify; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid;\">\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 2: Partes del cuento.</strong></span></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">El alumnado identifica las partes del cuento (inicio, nudo y desenlace) mediante actividades visuales e interactivas.</span></p>\n<p><br /></p>\n<p style=\"text-align: center;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong><br /></strong></span></p>\n</td>\n<td style=\"width: 23.4544%; text-align: justify; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid;\"><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"> 4.1.a. Leer textos escritos y multimodales adecuados a su desarrollo cognitivo, identificando el sentido global y la información relevante y movilizando de forma acompañada estrategias básicas de comprensión, para adquirir conocimiento.<br /></span></td>\n<td style=\"width: 31.8638%; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">4. Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita e implícita, realizando con ayuda reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos.</span></td>\n<td style=\"width: 20.5263%; height: 455.2px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.4.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.3.</span></td>\n</tr>\n<tr style=\"height: 296.8px;\">\n<td style=\"width: 24.2192%; height: 296.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;\">\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 3: Creamos un personaje.</strong></span></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">El alumnado inventa un personaje, lo dibuja y lo describe de forma oral.</span></p>\n<p><br /></p>\n</td>\n<td style=\"width: 23.4544%; height: 296.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">3.1.a. Producir textos orales y multimodales sencillos, con planificación acompañada a partir de modelos dados.</span><br /></td>\n<td style=\"width: 31.8638%; height: 296.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">3. Producir textos orales y multimodales, con coherencia, claridad y registro adecuados, para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas.</span></td>\n<td style=\"width: 20.5263%; height: 296.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.2.2.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.3</span></td>\n</tr>\n<tr style=\"height: 440.8px;\">\n<td style=\"width: 24.2192%; height: 440.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;\">\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 4: Elegimos un lugar.</strong></span></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">El alumnado crea y describe un lugar en el que se desarrolla su historia.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 5: Inventamos un problema.</strong></span></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">El alumnado piensa que le ocurrirá su personaje dentro de la historia.</span><br /></p>\n</td>\n<td style=\"width: 23.4544%; height: 440.8px; text-align: justify; background-color: #ffffff; border-color: #169179; border-style: solid;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">3.2.a. Participar en interacciones orales, a partir de modelos dados utilizando algunas normas básicas de la cortesía lingüística.</span></td>\n<td style=\"width: 31.8638%; height: 440.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">3. Producir textos orales y multimodales, con coherencia, claridad y registro adecuados, para expresar ideas, sentimientos y conceptos; construir conocimiento; establecer vínculos personales; y participar con autonomía y una actitud cooperativa y empática en interacciones orales variadas.</span></td>\n<td style=\"width: 20.5263%; height: 440.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.1.</span></td>\n</tr>\n<tr style=\"height: 312.8px;\">\n<td style=\"width: 24.2192%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 6: Desarrollamos la historia.</strong></span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">El alumnado secuencia qué ocurre después en su cuento, organizando ideas de forma lógica. </span></p>\n</td>\n<td style=\"width: 23.4544%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">5.1.a. Producir textos escritos y multimodales sencillos y coherentes, desde las diferentes etapas del proceso evolutivo de la escritura, ajustándose a modelos dados. </span></p>\n</td>\n<td style=\"width: 31.8638%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">5. Producir textos escritos y multimodales, con corrección gramatical y ortográfica básicas, secuenciando correctamente los contenidos y aplicando estrategias elementales de planificación, textualización, revisión y edición, para construir conocimiento y para dar respuesta a demandas comunicativas concretas.</span></td>\n<td style=\"width: 20.5263%; height: 312.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.2.2.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.2.3.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.5.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.6.</span></td>\n</tr>\n<tr style=\"height: 702.8px;\">\n<td style=\"width: 24.2192%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 7: Escribimos el inicio y el final.</strong></span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">El alumnado redacta frases sencillas para el inicio y el final del cuento con ayuda del docente</span></p>\n<p><br /></p>\n</td>\n<td style=\"width: 23.4544%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">9.1.a. Iniciarse en la reflexión sobre el funcionamiento de la lengua, prestando especial atención a la concordancia y a las relaciones de significado entre las palabras, a partir de la observación, comparación y manipulación de palabras, en un proceso acompañado de comprensión de textos en contextos significativos.</span></p>\n</td>\n<td style=\"width: 31.8638%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">8. Leer, interpretar y analizar, de manera acompañada, obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria.</span></td>\n<td style=\"width: 20.5263%; height: 702.8px; background-color: #ffffff; border-color: #169179; border-style: solid;\">\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.C.3.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.C.7.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.5.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.1.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.2.</span></p>\n</td>\n</tr>\n<tr style=\"height: 584.8px;\">\n<td style=\"width: 24.2192%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"><strong>Tarea 8: Creamos el cuento digital.</strong></span></p>\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">El alumnado elabora su cuento digital incluyendo texto, imágenes y narración oral. </span></p>\n<p><br /></p>\n</td>\n<td style=\"width: 23.4544%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\"> </span><br /><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">9.2.a. Revisar los textos propios y subsanar algunos problemas de comprensión lectora, de manera acompañada, usando la terminología lingüística básica adecuada. </span></p>\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">6.2.a. Compartir los resultados de un proceso de investigación sencillo, individual o grupal, sobre algún tema de interés personal orientado y realizado de manera acompañada.</span></p>\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">6.3.a. Iniciarse de manera acompañada en el uso, seguro y saludable de las tecnologías digitales en relación con la búsqueda de la información.</span></p>\n</td>\n<td style=\"width: 31.8638%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify;\">\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">9. Reflexionar de forma guiada sobre el lenguaje a partir de procesos de producción y comprensión de textos en contextos significativos, utilizando la terminología elemental adecuada, para iniciarse en el desarrollo de la conciencia lingüística y para mejorar las destrezas de producción y comprensión oral y escrita.</span></p>\n<p><span style=\"font-family: georgia, palatino, serif; font-size: 10pt;\">6. Buscar, seleccionar y contrastar información procedente de dos o más fuentes, de forma planificada y con el debido acompañamiento, evaluando su fiabilidad y reconociendo algunos riesgos de manipulación y desinformación, para transformarla en conocimiento y para comunicarla de manera creativa, adoptando un punto de vista personal y respetuoso con la propiedad intelectual.</span></p>\n</td>\n<td style=\"width: 20.5263%; height: 584.8px; background-color: #ffffff; border-color: #169179; border-style: solid;\">\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.2.2.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.3.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.5.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.6.</span><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.6.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.6.</span></p>\n</td>\n</tr>\n<tr style=\"height: 496.8px;\">\n<td style=\"width: 24.2192%; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify; height: 496.8px;\">\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong>Tarea 9: Presentamos nuestro cuento.</strong></span></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">Cada pareja presenta su cuento al grupo clase</span></p>\n<p><br /></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"><strong><br /></strong></span></p>\n</td>\n<td style=\"width: 23.4544%; background-color: #ffffff; border-color: #169179; border-style: solid; text-align: justify; height: 496.8px;\">\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"> 7.2.a. Compartir oralmente la experiencia de lectura iniciándose en la participación en comunidades lectoras de ámbito escolar para conseguir disfrutar de la dimensión social de la lectura. </span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">8.2.a. Reproducir, de manera acompañada, textos sencillos individuales o colectivos con intención literaria, adaptados a las diferentes etapas del proceso evolutivo de la escritura, a partir de modelos dados y en distintos soportes. </span><br /></p>\n</td>\n<td style=\"width: 31.8638%; background-color: #ffffff; border-color: #169179; border-style: solid; height: 496.8px;\">\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">7. Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura, para iniciar la construcción de la identidad lectora, para fomentar el gusto por la lectura como fuente de placer y para disfrutar de su dimensión social.</span></p>\n<p><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">8. Leer, interpretar y analizar, de manera acompañada, obras o fragmentos literarios adecuados a su desarrollo, estableciendo relaciones entre ellos e identificando el género literario y sus convenciones fundamentales, para iniciarse en el reconocimiento de la literatura como manifestación artística y fuente de placer, conocimiento e inspiración para crear textos de intención literaria.</span></p>\n</td>\n<td style=\"width: 20.5263%; background-color: #ffffff; border-color: #169179; border-style: solid; height: 496.8px;\">\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.B.3.4.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.C.5.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.C.8.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.C.3.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.C.7.</span><br /><span style=\"font-size: 10pt; font-family: georgia, palatino, serif;\">LCL.1.D.5.</span></p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd2nx7w-rh9hwwjmo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd2nx7w-rh9hwwjmo</odePageId>
+      <odeBlockId>block-1779221313497-cq0vp42n0</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd2nx7w-rh9hwwjmo</odePageId>
+          <odeBlockId>block-1779221313497-cq0vp42n0</odeBlockId>
+          <odeIdeviceId>idevice-1779221313493-benlpfqz9</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption></caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">PALABRAS QUE CUENTAN HISTORIAS</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Creación de un cuento digital con alumnado de 1º Educación Primaria</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Irene Mota Rivas</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
